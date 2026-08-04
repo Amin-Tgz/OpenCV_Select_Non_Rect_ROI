@@ -1,4 +1,4 @@
-# OpenCV_Select_Non_Rect_ROI
+# OpenCV_Select_Non _Rect_ROI
 
 This is sample code that show how select non rectangular ROI 
 
